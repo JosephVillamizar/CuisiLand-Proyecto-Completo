@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Arrancar Regletas (Spring Boot)",
+      "request": "launch",
+      "mainClass": "com.regletas.api.AplicacionRegletas",
+      "projectName": "regletas-cuisenaire"
+    }
+  ]
+}

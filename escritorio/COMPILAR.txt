@@ -1,0 +1,10 @@
+Programa de escritorio (CuisiLand.exe)
+
+1. Instala Go 1.24 o superior.
+2. Copia ../web/CuisiLand.html dentro de una carpeta "web" junto a main.go.
+3. Ejecuta:
+   go install github.com/akavel/rsrc@latest
+   rsrc -manifest cuisiland.exe.manifest -ico icono.ico -o rsrc_windows_amd64.syso
+   set GOOS=windows
+   set GOARCH=amd64
+   go build -trimpath -ldflags "-s -w -H=windowsgui" -o CuisiLand.exe .
