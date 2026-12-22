@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+node_modules/
+datos/
+escritorio/web/
+*.syso
+*.exe
+*.tmp
